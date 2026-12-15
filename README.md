@@ -1,23 +1,19 @@
-# Olá, sou Gustav Augustin 👋
+![Gustav Augustin — Product Designer e desenvolvedor full stack em formação](./assets/terminal.svg)
 
-**Product Designer em formação como desenvolvedor full stack**
-
-Trabalho com pesquisa de UX, prototipação no Figma e design systems. Aqui compartilho meus estudos de desenvolvimento web e mostro como levo decisões de design para o código.
-
-## Projetos de interface
-
-| Projeto | O que observar |
-| --- | --- |
-| [Travelgram](https://github.com/gustav-dev/projeto-travelgram) | Como o perfil de uma viajante e a galeria de fotos dividem a página. |
-| [Guia de Busan](https://github.com/gustav-dev/local-turistico) | Como fotos, títulos e categorias ajudam a comparar três destinos turísticos. |
-| [Livro de Receitas](https://github.com/gustav-dev/projeto-1-frontend) | Como listas de ingredientes e etapas de preparo organizam uma receita de cupcake. |
-
-## Ferramentas e estudos
-
-- **Design** · Figma, protótipos, testes de usabilidade e design systems.
-- **Desenvolvimento** · HTML, CSS, JavaScript e ferramentas no-code.
-- **Em estudo** · React, TypeScript, Next.js, Node.js, Python e bancos de dados.
-
-## Contato
+Trabalho com pesquisa de UX, prototipação e design systems. Aqui compartilho meus estudos de desenvolvimento web, com foco em como as pessoas navegam, leem e interagem com as interfaces.
 
 [LinkedIn](https://linkedin.com/gustavaugustin) · [E-mail](mailto:augustin.gustav@gmail.com)
+
+## Projetos
+
+| Repositório | Foco do estudo |
+| --- | --- |
+| [Travelgram](https://github.com/gustav-dev/projeto-travelgram) | Galeria de fotos e organização do CSS por componente |
+| [Guia de Busan](https://github.com/gustav-dev/local-turistico) | Hierarquia visual em um guia turístico |
+| [Livro de Receitas](https://github.com/gustav-dev/projeto-1-frontend) | Tipografia e leitura de instruções passo a passo |
+
+## Ferramentas
+
+`Figma` `HTML` `CSS` `JavaScript` `GitHub`
+
+**Em estudo** · React, TypeScript, Next.js, Node.js, Python e bancos de dados.
