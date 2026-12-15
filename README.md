@@ -22,7 +22,7 @@ Sou **Desenvolvimento Fullstack**, tenho experiência sólida em **UX/UI Design*
 ## 🛠️ Tecnologias & Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,html,css,js,ts,tailwind,python,django,postgresql,github,wordpress,figma,linux" />
+  <img src="https://skillicons.dev/icons?i=vscode,Elementor,html,css,js,ts,tailwind,python,django,postgresql,github,wordpress,figma,linux" />
 </p>
 
 ---
